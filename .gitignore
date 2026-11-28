@@ -1,0 +1,5 @@
+raw/
+*.tmp.mp4
+*.log
+sheet-rows.json
+node_modules/
